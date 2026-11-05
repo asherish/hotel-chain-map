@@ -49,11 +49,11 @@
   "spiders": {
     "accor": {
       "chain": "Accor",
-      "feature_count": 5843,
-      "feature_count_raw": 5844,
-      "run_id": "2026-10-17-13-32-31",
-      "run_start_time": "2026-10-17T13:32:31Z",
-      "source_url": "https://alltheplaces-data.openaddresses.io/runs/2026-10-17-13-32-31/output/accor.geojson",
+      "feature_count": 5700,
+      "feature_count_raw": 5701,
+      "run_id": "2026-10-24-13-32-37",
+      "run_start_time": "2026-10-24T13:32:37Z",
+      "source_url": "https://alltheplaces-data.openaddresses.io/runs/2026-10-24-13-32-37/output/accor.geojson",
       "stale": false
     },
     "best_western": {
@@ -72,7 +72,7 @@
       "run_id": "2026-08-29-13-32-18",
       "run_start_time": "2026-08-29T13:32:18Z",
       "source_url": "https://alltheplaces-data.openaddresses.io/runs/2026-08-29-13-32-18/output/hilton.geojson",
-      "stale": false
+      "stale": true
     },
     "hyatt": {
       "chain": "Hyatt",
@@ -94,11 +94,11 @@
     },
     "marriott_hotels": {
       "chain": "Marriott",
-      "feature_count": 8965,
-      "feature_count_raw": 8966,
-      "run_id": "2026-10-17-13-32-31",
-      "run_start_time": "2026-10-17T13:32:31Z",
-      "source_url": "https://alltheplaces-data.openaddresses.io/runs/2026-10-17-13-32-31/output/marriott_hotels.geojson",
+      "feature_count": 8980,
+      "feature_count_raw": 8981,
+      "run_id": "2026-10-24-13-32-37",
+      "run_start_time": "2026-10-24T13:32:37Z",
+      "source_url": "https://alltheplaces-data.openaddresses.io/runs/2026-10-24-13-32-37/output/marriott_hotels.geojson",
       "stale": false
     },
     "ritz_carlton": {
@@ -106,9 +106,9 @@
       "feature_count": 0,
       "feature_count_raw": 131,
       "ritz_duplicates_dropped": 131,
-      "run_id": "2026-10-17-13-32-31",
-      "run_start_time": "2026-10-17T13:32:31Z",
-      "source_url": "https://alltheplaces-data.openaddresses.io/runs/2026-10-17-13-32-31/output/ritz_carlton.geojson",
+      "run_id": "2026-10-24-13-32-37",
+      "run_start_time": "2026-10-24T13:32:37Z",
+      "source_url": "https://alltheplaces-data.openaddresses.io/runs/2026-10-24-13-32-37/output/ritz_carlton.geojson",
       "stale": false
     }
   }
