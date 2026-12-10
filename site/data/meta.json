@@ -49,11 +49,11 @@
   "spiders": {
     "accor": {
       "chain": "Accor",
-      "feature_count": 5876,
-      "feature_count_raw": 5877,
-      "run_id": "2026-11-14-13-32-33",
-      "run_start_time": "2026-11-14T13:32:33Z",
-      "source_url": "https://alltheplaces-data.openaddresses.io/runs/2026-11-14-13-32-33/output/accor.geojson",
+      "feature_count": 5911,
+      "feature_count_raw": 5912,
+      "run_id": "2026-12-05-13-32-33",
+      "run_start_time": "2026-12-05T13:32:33Z",
+      "source_url": "https://alltheplaces-data.openaddresses.io/runs/2026-12-05-13-32-33/output/accor.geojson",
       "stale": false
     },
     "best_western": {
@@ -78,37 +78,37 @@
       "chain": "Hyatt",
       "feature_count": 1610,
       "feature_count_raw": 1610,
-      "run_id": "2026-11-14-13-32-33",
-      "run_start_time": "2026-11-14T13:32:33Z",
-      "source_url": "https://alltheplaces-data.openaddresses.io/runs/2026-11-14-13-32-33/output/hyatt.geojson",
+      "run_id": "2026-11-21-13-32-33",
+      "run_start_time": "2026-11-21T13:32:33Z",
+      "source_url": "https://alltheplaces-data.openaddresses.io/runs/2026-11-21-13-32-33/output/hyatt.geojson",
       "stale": false
     },
     "ihg_hotels": {
       "chain": "IHG",
-      "feature_count": 6976,
-      "feature_count_raw": 6984,
-      "run_id": "2026-10-10-13-32-41",
-      "run_start_time": "2026-10-10T13:32:41Z",
-      "source_url": "https://alltheplaces-data.openaddresses.io/runs/2026-10-10-13-32-41/output/ihg_hotels.geojson",
+      "feature_count": 7312,
+      "feature_count_raw": 7321,
+      "run_id": "2026-12-05-13-32-33",
+      "run_start_time": "2026-12-05T13:32:33Z",
+      "source_url": "https://alltheplaces-data.openaddresses.io/runs/2026-12-05-13-32-33/output/ihg_hotels.geojson",
       "stale": false
     },
     "marriott_hotels": {
       "chain": "Marriott",
-      "feature_count": 9000,
-      "feature_count_raw": 9001,
-      "run_id": "2026-11-14-13-32-33",
-      "run_start_time": "2026-11-14T13:32:33Z",
-      "source_url": "https://alltheplaces-data.openaddresses.io/runs/2026-11-14-13-32-33/output/marriott_hotels.geojson",
+      "feature_count": 8933,
+      "feature_count_raw": 8933,
+      "run_id": "2026-12-05-13-32-33",
+      "run_start_time": "2026-12-05T13:32:33Z",
+      "source_url": "https://alltheplaces-data.openaddresses.io/runs/2026-12-05-13-32-33/output/marriott_hotels.geojson",
       "stale": false
     },
     "ritz_carlton": {
       "chain": "Marriott",
       "feature_count": 0,
-      "feature_count_raw": 132,
-      "ritz_duplicates_dropped": 132,
-      "run_id": "2026-11-14-13-32-33",
-      "run_start_time": "2026-11-14T13:32:33Z",
-      "source_url": "https://alltheplaces-data.openaddresses.io/runs/2026-11-14-13-32-33/output/ritz_carlton.geojson",
+      "feature_count_raw": 130,
+      "ritz_duplicates_dropped": 130,
+      "run_id": "2026-12-05-13-32-33",
+      "run_start_time": "2026-12-05T13:32:33Z",
+      "source_url": "https://alltheplaces-data.openaddresses.io/runs/2026-12-05-13-32-33/output/ritz_carlton.geojson",
       "stale": false
     }
   }
